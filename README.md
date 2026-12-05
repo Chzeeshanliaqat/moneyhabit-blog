@@ -1,8 +1,8 @@
-# MoneyHabit.blog — static site
+# MoneyHabit blog posting — GitHub article store
 
-GitHub-hosted static site. Posting does not need Lovable.
+Blog posting is handled by GitHub: every MoneyHabit article is stored here as
+`content/<slug>.json` (title, excerpt, html, category, image, sources, dates).
 
-- Articles live as JSON in `content/<slug>.json`.
-- `node build.mjs` regenerates the pre-built HTML in `site/` (and the repo root copy served by GitHub Pages).
-- Images stay on external storage URLs; only HTML/CSS/JSON live in this repo.
-- Custom domain: moneyhabit.blog (see CNAME).
+The live site itself is NOT hosted here and is not being shifted. Articles are
+also inserted into the fallback database that the site frontend merges, so a
+post is never dependent on Lovable credits to be created and stored.
